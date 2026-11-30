@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candidate Website Template</title>
+<meta name="description" content="Campaign website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<!--
+  ============================================================
+  CAMPAIGN IN A BOX — CANDIDATE WEBSITE TEMPLATE (Washington)
+  Poster-style edition
+  ============================================================
+  HOW TO USE
+  1. Edit ONLY the SITE block below ("EDIT BELOW" → "STOP EDITING").
+  2. Photos: heroPhoto = wide photo of you outdoors in the district
+     (you on one side, open space on the other). Leave "" to use the
+     built-in Washington mountain artwork.
+  3. Paste your donation link and sign-up form endpoint.
+     formAction "" = sign-ups open an email to your campaign address.
+  4. REQUIRED BY LAW: paidForBy + committeeAddress (footer sponsor ID).
+  5. Save as index.html and upload to any host.
+  Not legal advice. Confirm PDC sponsor-ID rules before launch.
+  ============================================================
+-->
+<style>
+  :root{
+    --field:#ffd21f;      /* big flat color field */
+    --ink:#0d1e24;        /* text + dark blocks */
+    --pop:#2f9db0;        /* secondary color (waves, footer art) */
+    --light:#e8eef0;
+    --head:"Inter", "Helvetica Neue", Arial, sans-serif;
+    --cond:"Oswald", "Arial Narrow", Impact, sans-serif;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--field);color:var(--ink);font-family:var(--head);font-weight:500;font-size:18px;line-height:1.55}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  .skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:99;background:#fff;padding:8px}
+
+  /* ---------- HEADER (sits on the hero photo) ---------- */
+  header{position:absolute;top:0;left:0;right:0;z-index:20}
+  header .wrap{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding-top:22px;max-width:1320px}
+  .badge{display:block;text-decoration:none;background:var(--field);color:var(--ink);padding:14px 18px 12px;transform:rotate(-4deg);box-shadow:0 10px 0 rgba(0,0,0,.18);line-height:.86;margin-top:6px}
+  .badge .ln{font-family:var(--head);font-weight:900;font-size:46px;letter-spacing:-.04em;text-transform:uppercase;display:block}
+  .badge .tag{display:inline-block;margin-top:8px;background:var(--ink);color:var(--field);font-family:var(--cond);font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px 4px}
+  .badge .sub{display:block;margin-top:6px;font-weight:900;font-size:13px;letter-spacing:.02em;text-transform:uppercase}
+  nav.main{display:flex;align-items:center;gap:26px;margin-top:20px}
+  nav.main .links{display:flex;flex-wrap:wrap;gap:6px 24px;max-width:420px;justify-content:flex-end}
+  nav.main .links a{font-family:var(--cond);font-weight:500;font-size:19px;color:var(--field);text-decoration:none;letter-spacing:.01em}
+  nav.main .links a:hover{text-decoration:underline;text-underline-offset:5px}
+  .soc{display:flex;gap:14px}
+  .soc a{color:var(--field);font-family:var(--cond);font-size:14px;font-weight:600;text-decoration:none;opacity:.9}
+  .btn-dark{display:inline-block;background:var(--ink);color:#fff;font-family:var(--cond);font-weight:600;font-size:20px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;padding:16px 26px 14px;border:2px solid var(--light);transition:background .15s,color .15s;cursor:pointer}
+  .btn-dark:hover{background:var(--field);color:var(--ink);border-color:var(--ink)}
+  .burger{display:none;background:var(--ink);color:var(--field);border:0;font-family:var(--cond);font-size:18px;padding:10px 14px;text-transform:uppercase;cursor:pointer}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:760px;background:#2b3a3f;color:#fff;overflow:hidden;display:flex;align-items:center}
+  .hero .photo{position:absolute;inset:0;background-size:cover;background-position:30% center}
+  .hero .photo svg{width:100%;height:100%;display:block}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,30,36,.05) 35%,rgba(13,30,36,.55) 100%)}
+  .hero .copy{position:relative;z-index:2;margin-left:auto;width:min(560px,100%);padding:200px 28px 150px 0;text-align:center}
+  .hero h1{margin:0;font-weight:900;text-transform:uppercase;color:var(--field);letter-spacing:-.02em;line-height:.98;font-size:clamp(40px,5.2vw,68px);text-shadow:0 2px 18px rgba(0,0,0,.25)}
+  .hero h1 span{display:block}
+  .hero h1 span:last-child{font-size:.72em;margin-top:6px}
+  .hero p{font-weight:700;font-size:19px;line-height:1.5;margin:26px auto 0;max-width:30ch;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+  .wave{position:absolute;left:0;right:0;bottom:-1px;z-index:3;line-height:0}
+  .wave svg{width:100%;height:110px;display:block}
+
+  /* ---------- VIDEOS ---------- */
+  .videos{padding:40px 0 30px}
+  .vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .vid{position:relative;aspect-ratio:16/9;background:var(--ink);color:var(--field);text-decoration:none;display:flex;align-items:flex-end;padding:12px;overflow:hidden;background-size:cover;background-position:center}
+  .vid::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,30,36,.85),rgba(13,30,36,.1) 60%)}
+  .vid b{position:relative;font-family:var(--cond);font-weight:600;font-size:17px;text-transform:uppercase;line-height:1.1}
+  .vid i{position:absolute;top:50%;left:50%;width:58px;height:40px;margin:-20px 0 0 -29px;background:var(--field);border-radius:10px}
+  .vid i::after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid var(--ink);border-top:9px solid transparent;border-bottom:9px solid transparent}
+
+  /* ---------- BIG HEADLINES ---------- */
+  .mega{font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:.92;margin:0;color:var(--ink)}
+  .mega.xl{font-size:clamp(48px,7.6vw,96px)}
+  .mega.md{font-size:clamp(28px,4vw,50px);letter-spacing:-.02em}
+  .center{text-align:center}
+  section{padding:90px 0}
+
+  /* ---------- ABOUT (dark band) ---------- */
+  .about{background:var(--ink);color:var(--light)}
+  .about .grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
+  .about .mega{color:var(--field)}
+  .about p{font-size:19px;margin:0 0 18px}
+  .about .pic{aspect-ratio:4/5;background:#20343b;border:10px solid var(--field);transform:rotate(-2deg)}
+  .about .pic img,.about .pic svg{width:100%;height:100%;object-fit:cover}
+  .stats{display:flex;gap:0;margin-top:28px;border-top:3px solid var(--field)}
+  .stats div{flex:1;padding:16px 12px 0 0}
+  .stats b{display:block;font-family:var(--cond);font-weight:700;font-size:40px;color:var(--field);line-height:1}
+  .stats span{font-family:var(--cond);text-transform:uppercase;font-size:15px;letter-spacing:.04em}
+
+  /* ---------- PLATFORM (numbered list, no cards) ---------- */
+  .plat-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+  .plat-head p{max-width:34ch;font-weight:700;margin:0}
+  .plank{display:grid;grid-template-columns:110px 1fr 1.1fr;gap:28px;padding:30px 0;border-top:4px solid var(--ink);align-items:start}
+  .plank:last-child{border-bottom:4px solid var(--ink)}
+  .plank .n{font-family:var(--cond);font-weight:700;font-size:64px;line-height:.8}
+  .plank h3{font-weight:900;text-transform:uppercase;font-size:30px;line-height:1;letter-spacing:-.02em;margin:0}
+  .plank p{margin:0 0 8px;font-weight:600}
+  .plank ul{margin:0;padding:0;list-style:none;font-family:var(--cond);font-size:19px;text-transform:uppercase;letter-spacing:.01em}
+  .plank li{padding:3px 0}
+  .plank li::before{content:"→ "}
+
+  /* ---------- QUOTE (teal band) ---------- */
+  .quote{background:var(--pop);color:#fff;padding:80px 0}
+  .quote blockquote{margin:0;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(28px,4vw,52px);line-height:1}
+  .quote cite{display:block;margin-top:18px;font-style:normal;font-family:var(--cond);font-size:20px;text-transform:uppercase;color:var(--ink)}
+
+  /* ---------- ENDORSEMENTS ---------- */
+  .endorse{columns:2;column-gap:60px;margin-top:40px}
+  .endorse div{break-inside:avoid;padding:14px 0;border-bottom:2px solid rgba(13,30,36,.25)}
+  .endorse b{font-weight:900;text-transform:uppercase;font-size:22px;letter-spacing:-.01em;display:block}
+  .endorse span{font-family:var(--cond);text-transform:uppercase;font-size:16px}
+
+  /* ---------- EVENTS ---------- */
+  .events{background:var(--ink);color:var(--light)}
+  .events .mega{color:var(--field)}
+  .ev{display:grid;grid-template-columns:130px 1fr auto;gap:24px;align-items:center;padding:22px 0;border-bottom:2px solid rgba(232,238,240,.18)}
+  .ev .d{font-family:var(--cond);color:var(--field);text-transform:uppercase;line-height:.9}
+  .ev .d small{display:block;font-size:20px}
+  .ev .d b{font-size:58px;font-weight:700}
+  .ev h3{margin:0;font-weight:900;text-transform:uppercase;font-size:24px;letter-spacing:-.01em}
+  .ev p{margin:4px 0 0;font-family:var(--cond);font-size:17px;text-transform:uppercase;opacity:.85}
+  .btn-field{display:inline-block;background:var(--field);color:var(--ink);font-family:var(--cond);font-weight:600;font-size:18px;text-transform:uppercase;text-decoration:none;padding:12px 20px 10px;border:2px solid var(--field)}
+  .btn-field:hover{background:transparent;color:var(--field)}
+
+  /* ---------- JOIN (donate + form) ---------- */
+  .join .sub{margin-top:10px}
+  .jgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:60px;align-items:start}
+  .ask{font-weight:900;text-transform:uppercase;text-align:center;font-size:22px;line-height:1.15;letter-spacing:-.01em;margin:0 0 22px}
+  .amts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .amts a{background:var(--ink);color:var(--field);text-align:center;text-decoration:none;font-family:var(--cond);font-weight:600;font-size:22px;padding:16px 0 14px}
+  .amts a.wide{grid-column:1/-1;color:#fff;text-transform:uppercase}
+  .amts a:hover{background:#000}
+  .tiny{font-size:13px;text-align:center;margin-top:10px;font-weight:600}
+  form.vol label.l{display:block;font-weight:700;font-size:16px;margin:16px 0 6px}
+  form.vol label.l em{font-style:normal;font-weight:500;font-size:12px;opacity:.7}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  input,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:2px solid var(--ink);border-radius:4px;background:var(--light);color:var(--ink)}
+  input:focus,textarea:focus{outline:3px solid var(--pop);outline-offset:1px}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opts label{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);padding:6px 10px;font-family:var(--cond);text-transform:uppercase;font-size:15px;cursor:pointer;background:transparent}
+  .opts input{width:auto}
+  .opts label:has(input:checked){background:var(--ink);color:var(--field)}
+  .consent{font-size:12px;font-weight:600;margin-top:14px;display:flex;gap:8px;align-items:flex-start}
+  .consent input{width:auto;margin-top:3px}
+  .submit{margin-top:20px;background:transparent;color:var(--ink);border:3px solid var(--ink);font-family:var(--cond);font-weight:600;font-size:20px;text-transform:uppercase;padding:14px 28px 12px;cursor:pointer}
+  .submit:hover{background:var(--ink);color:var(--field)}
+  #formStatus{font-weight:700;font-size:15px;min-height:1em}
+
+  .vote{padding:20px 0 70px}
+  .bigbar{display:block;background:var(--ink);color:var(--field);text-align:center;text-decoration:none;font-family:var(--cond);font-weight:600;font-size:clamp(26px,3.6vw,42px);text-transform:uppercase;padding:26px 20px 22px}
+  .bigbar:hover{background:#000}
+  .vtips{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:30px;font-weight:600;font-size:16px}
+  .vtips b{display:block;font-weight:900;text-transform:uppercase;font-size:19px;margin-bottom:4px}
+
+  /* ---------- FOOTER ---------- */
+  footer{position:relative;padding:20px 0 0}
+  .fbar{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+  .fbar .badge{transform:rotate(-4deg) scale(.7);transform-origin:left center;box-shadow:none;background:var(--ink);color:var(--field);margin:0}
+  .fbar .badge .tag{background:var(--field);color:var(--ink)}
+  .paid{border:3px solid var(--ink);padding:10px 14px;font-weight:800;font-size:15px;line-height:1.35;max-width:340px}
+  .fcontact{font-weight:600;font-size:15px}
+  .fsoc{display:flex;gap:14px;font-family:var(--cond);text-transform:uppercase;font-size:15px}
+  .fsoc a{text-decoration:none}
+  .scene{margin-top:30px;line-height:0}
+  .scene svg{width:100%;height:auto;display:block}
+
+  /* ---------- MOBILE ---------- */
+  @media (max-width:960px){
+    header{position:absolute}
+    header .wrap{align-items:center}
+    .badge .ln{font-size:34px}
+    nav.main{margin-top:0}
+    nav.main .links,nav.main .soc{display:none}
+    nav.main .btn-dark{display:none}
+    .burger{display:block}
+    nav.main.open{position:fixed;inset:0;background:var(--ink);flex-direction:column;justify-content:center;gap:30px;z-index:50;margin:0}
+    nav.main.open .links{display:flex;flex-direction:column;align-items:center;max-width:none;gap:18px}
+    nav.main.open .links a{font-size:34px}
+    nav.main.open .btn-dark,nav.main.open .soc{display:flex}
+    nav.main.open .burger{position:absolute;top:24px;right:24px}
+    .hero{min-height:0;flex-direction:column}
+    .hero .photo{position:relative;height:520px}
+    .hero::after{display:none}
+    .hero .copy{margin:0;width:100%;padding:40px 24px 140px;background:var(--ink)}
+    .about .grid,.jgrid{grid-template-columns:1fr}
+    .about .pic{max-width:360px}
+    .vgrid{grid-template-columns:1fr 1fr}
+    .plank{grid-template-columns:70px 1fr;gap:16px}
+    .plank .n{font-size:44px}
+    .plank > div:last-child{grid-column:2}
+    .endorse{columns:1}
+    .ev{grid-template-columns:90px 1fr}
+    .ev .d b{font-size:44px}
+    .ev .btn-field{grid-column:2;justify-self:start}
+    .vtips{grid-template-columns:1fr}
+    section{padding:64px 0}
+  }
+  @media (max-width:520px){ .vgrid,.row2{grid-template-columns:1fr} .badge .ln{font-size:28px} }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<script>
+/* ===================== EDIT BELOW ===================== */
+const SITE = {
+  firstName: "Jane",
+  lastName: "Candidate",
+  badgeName: "CANDIDATE",                 // big word on the logo badge (usually last name)
+  office: "State Representative",
+  officeShort: "For State Rep",          // tag inside the badge
+  district: "25th Legislative District",
+  party: "Prefers Republican Party",     // "" for nonpartisan races
+  electionDate: "November 7, 2028",
+
+  // Hero: three stacked lines (keep each short)
+  heroLines: ["Pierce County born.", "Main Street tested.", "Focused on your budget."],
+  heroIntro: "Jane Candidate is a small-business owner and mom of three running to make our corner of Washington affordable again: lower costs, safer streets, and schools that put parents first.",
+
+  // Palette: "gold" (yellow/ink/teal), "evergreen", "cascade", or "custom"
+  palette: "gold",
+  colors: { field: "#ffd21f", ink: "#0d1e24", pop: "#2f9db0" },
+
+  heroPhoto: "",     // wide outdoor photo of you in the district; "" = built-in mountain art
+  aboutPhoto: "",    // vertical candid photo
+
+  donateUrl: "https://example.com/donate",
+  formAction: "",
+  email: "info@example.com",
+  phone: "(253) 555-0100",
+  mailingAddressForChecks: "PO Box 0000, Puyallup, WA 98371",
+  social: { Facebook: "#", Instagram: "#", X: "#", YouTube: "#" },
+
+  // Videos: title + link (YouTube etc.) + optional thumbnail image URL
+  videos: [
+    { title: "Why I'm running", url: "#", thumb: "" },
+    { title: "Gas, groceries, rent", url: "#", thumb: "" },
+    { title: "Back the badge", url: "#", thumb: "" },
+    { title: "Parents are partners", url: "#", thumb: "" }
+  ],
+
+  aboutTitle: "One of us. Ready to work for us.",
+  aboutText: [
+    "Jane grew up in Puyallup, met her husband at Puyallup High, and has run the family hardware store on Meridian for 14 years.",
+    "She has coached girls' softball, served on the PTA board and volunteered with the fire auxiliary. She is running because families here pay more every year for gas, groceries and housing, and Olympia keeps asking for more."
+  ],
+  stats: [ { big: "14", small: "Years in business" }, { big: "3", small: "Kids in public school" }, { big: "4th", small: "Generation local" } ],
+
+  platformIntro: "Local problems. Common-sense fixes. No national talking points.",
+  platform: [
+    { title: "Make Washington affordable", text: "Every new tax shows up at the pump, the grocery store and the rent check.", points: ["No new taxes on working families", "Lower the gas tax burden", "Audit spending before asking for more"] },
+    { title: "Safe neighborhoods", text: "Back the officers who protect us and hold repeat offenders accountable.", points: ["Fully staff police and deputies", "Fentanyl enforcement and treatment", "Keep the sheriff elected by voters"] },
+    { title: "Parents and great schools", text: "Parents are partners, not bystanders.", points: ["Parents can see the curriculum", "Fairness in girls' sports", "Reading and math first"] },
+    { title: "Homes people can afford", text: "Let families build and buy again.", points: ["Faster permits", "Lower fees on starter homes", "Protect property rights"] }
+  ],
+
+  quote: "I'm not running to join a team in Olympia. I'm running to bring my neighbors' voices there.",
+
+  endorsements: [
+    { name: "Former Mayor Pat Lee", role: "City of Example" },
+    { name: "Local Deputies Association", role: "Public safety" },
+    { name: "Main Street Business Owners", role: "50+ local businesses" },
+    { name: "Coach Sam Ortiz", role: "Youth sports" },
+    { name: "Valley Farm Families", role: "Agriculture" },
+    { name: "Retired Fire Chief R. Nguyen", role: "Fire & EMS" }
+  ],
+
+  events: [
+    { month: "Mar", day: "14", title: "Campaign Kickoff BBQ", detail: "Pioneer Park Pavilion · 4–7 pm", link: "#" },
+    { month: "Mar", day: "28", title: "Doorbelling Saturday", detail: "Meet at the hardware store · 10 am", link: "#" },
+    { month: "Apr", day: "09", title: "Coffee with Jane", detail: "Main Street Café · 8 am", link: "#" }
+  ],
+
+  joinHeadline: ["Join the campaign", "Powered by neighbors,", "not special interests"],
+  donateAsk: "Washington deserves a government that works for us. Chip in to join the fight.",
+  donateAmounts: [10, 25, 50, 100],
+  donateNote: "Contributions are subject to Washington State limits. State law requires donor name and address, and employer and occupation for larger gifts.",
+
+  // REQUIRED sponsor ID (PDC)
+  paidForBy: "Friends of Jane Candidate",
+  committeeAddress: "PO Box 0000, Puyallup, WA 98371"
+};
+/* ===================== STOP EDITING ===================== */
+</script>
+
+<header>
+  <div class="wrap">
+    <a class="badge" href="#top" id="badge" aria-label="Home"></a>
+    <nav class="main" id="nav" aria-label="Main">
+      <div class="links">
+        <a href="#about">About</a><a href="#platform">Platform</a><a href="#endorsements">Endorsements</a>
+        <a href="#events">Events</a><a href="#join">Volunteer</a><a href="#vote">Vote</a>
+      </div>
+      <div class="soc" id="navSoc"></div>
+      <a class="btn-dark" id="navDonate" href="#">Donate now</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="photo" id="heroPhoto"></div>
+    <div class="copy">
+      <h1 id="heroH1"></h1>
+      <p id="heroP"></p>
+    </div>
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path d="M0 70 C 180 20 360 20 540 55 S 900 105 1080 70 S 1320 20 1440 45 L1440 110 L0 110 Z" fill="var(--field)"/></svg>
+    </div>
+  </div>
+
+  <div class="videos"><div class="wrap"><div class="vgrid" id="vgrid"></div></div></div>
+
+  <section class="about" id="about">
+    <div class="wrap grid">
+      <div class="pic" id="aboutPic"></div>
+      <div>
+        <h2 class="mega md" id="aboutTitle" style="margin-bottom:26px"></h2>
+        <div id="aboutText"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platform">
+    <div class="wrap">
+      <div class="plat-head">
+        <h2 class="mega xl">The Plan</h2>
+        <p id="platIntro"></p>
+      </div>
+      <div id="planks"></div>
+    </div>
+  </section>
+
+  <div class="quote"><div class="wrap"><blockquote id="quote"></blockquote><cite id="quoteBy"></cite></div></div>
+
+  <section id="endorsements">
+    <div class="wrap">
+      <h2 class="mega xl">Endorsed by<br>neighbors</h2>
+      <div class="endorse" id="endorse"></div>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <div class="wrap">
+      <h2 class="mega xl" style="margin-bottom:30px">On the trail</h2>
+      <div id="evlist"></div>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap">
+      <h2 class="mega xl center" id="joinH"></h2>
+      <div class="jgrid">
+        <div id="donate">
+          <p class="ask" id="ask"></p>
+          <div class="amts" id="amts"></div>
+          <p class="tiny" id="dnote"></p>
+        </div>
+        <form class="vol" id="volForm" aria-label="Volunteer sign-up">
+          <label class="l">Name</label>
+          <div class="row2">
+            <div><label class="l" style="margin:0 0 4px;font-size:12px">First name <em>(required)</em></label><input name="first" required></div>
+            <div><label class="l" style="margin:0 0 4px;font-size:12px">Last name <em>(required)</em></label><input name="last" required></div>
+          </div>
+          <label class="l">Email <em>(required)</em></label><input type="email" name="email" required>
+          <div class="row2">
+            <div><label class="l">Mobile <em>(optional)</em></label><input type="tel" name="phone"></div>
+            <div><label class="l">ZIP</label><input name="zip" inputmode="numeric" maxlength="5"></div>
+          </div>
+          <label class="l">I can help with</label>
+          <div class="opts">
+            <label><input type="checkbox" name="help" value="doors">Doorbelling</label>
+            <label><input type="checkbox" name="help" value="phones">Calls & texts</label>
+            <label><input type="checkbox" name="help" value="sign">Yard sign</label>
+            <label><input type="checkbox" name="help" value="host">Host an event</label>
+            <label><input type="checkbox" name="help" value="chase">Ballot chase</label>
+            <label><input type="checkbox" name="help" value="observe">Observer</label>
+          </div>
+          <label class="l">What are you fighting for? <em>(optional)</em></label>
+          <textarea name="note" rows="3"></textarea>
+          <label class="consent"><input type="checkbox" name="sms" value="yes"><span id="consentTxt"></span></label>
+          <button class="submit" type="submit">Join the team</button>
+          <p id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="vote" id="vote">
+    <div class="wrap">
+      <a class="bigbar" href="https://www.votewa.gov" target="_blank" rel="noopener">Check my registration &amp; ballot</a>
+      <div class="vtips">
+        <div><b>Ballots come by mail</b>Every registered Washington voter gets one about 18 days before Election Day.</div>
+        <div><b>Sign like you always do</b>Your signature is checked. If the county contacts you, respond fast so your vote counts.</div>
+        <div><b>Return by 8 p.m.</b>Use any drop box, or mail it postmarked by Election Day.</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap fbar">
+    <span class="badge" id="fbadge" aria-hidden="true"></span>
+    <div class="paid" id="paid"></div>
+    <div class="fcontact" id="fcontact"></div>
+    <div class="fsoc" id="fsoc"></div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <!-- Original Washington scene: layered Cascades, a volcano, evergreen ridge -->
+    <svg viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 210 L120 150 L210 190 L330 110 L430 170 L520 120 L640 185 L720 95 L790 60 L860 95 L940 160 L1050 115 L1160 175 L1270 125 L1440 180 L1440 300 L0 300 Z" fill="var(--pop)" opacity=".55"/>
+      <path d="M760 80 L790 60 L822 82 L806 92 L790 84 L774 94 Z" fill="#fff" opacity=".9"/>
+      <path d="M0 240 L160 200 L300 232 L470 190 L600 228 L760 196 L930 236 L1100 200 L1260 232 L1440 205 L1440 300 L0 300 Z" fill="var(--pop)"/>
+      <g fill="var(--ink)">
+        <path d="M0 300 L0 262 C 200 250 380 270 560 258 S 920 246 1100 262 S 1340 252 1440 258 L1440 300 Z"/>
+        <g id="trees"></g>
+      </g>
+    </svg>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const S = SITE, $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const full = `${S.firstName} ${S.lastName}`;
+
+  // Palette
+  const P = {
+    gold:      { field:"#ffd21f", ink:"#0d1e24", pop:"#2f9db0" },
+    evergreen: { field:"#e9e2cf", ink:"#12302a", pop:"#c8492e" },
+    cascade:   { field:"#f2b134", ink:"#1b2440", pop:"#3f7d5c" }
+  };
+  const c = S.palette === "custom" ? S.colors : (P[S.palette] || P.gold);
+  const r = document.documentElement.style;
+  r.setProperty("--field", c.field); r.setProperty("--ink", c.ink); r.setProperty("--pop", c.pop);
+  document.title = `${full} for ${S.office} | ${S.district}`;
+
+  // Badge
+  const badge = `<span class="ln">${esc(S.badgeName)}</span><span class="tag">${esc(S.officeShort)}</span><span class="sub">${esc(S.district)}</span>`;
+  $("badge").innerHTML = badge; $("fbadge").innerHTML = badge;
+
+  // Nav
+  const socHTML = Object.entries(S.social).filter(([,u])=>u).map(([k,u])=>`<a href="${esc(u)}">${esc(k)}</a>`).join("");
+  $("navSoc").innerHTML = socHTML; $("fsoc").innerHTML = socHTML;
+  $("navDonate").href = S.donateUrl;
+  const nav = $("nav"), burger = $("burger");
+  burger.addEventListener("click", () => { const o = nav.classList.toggle("open"); burger.setAttribute("aria-expanded", o); burger.textContent = o ? "Close" : "Menu"; });
+  nav.querySelectorAll(".links a").forEach(a => a.addEventListener("click", () => { nav.classList.remove("open"); burger.textContent = "Menu"; }));
+
+  // Hero
+  $("heroH1").innerHTML = S.heroLines.map(l => `<span>${esc(l)}</span>`).join("");
+  $("heroP").textContent = S.heroIntro;
+  if (S.heroPhoto) { $("heroPhoto").style.backgroundImage = `url("${S.heroPhoto}")`; }
+  else {
+    $("heroPhoto").innerHTML = `
+    <svg viewBox="0 0 1440 800" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Placeholder: replace with a photo of the candidate in the district">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55666c"/><stop offset=".6" stop-color="#8b9a9d"/><stop offset="1" stop-color="#6c7b7d"/></linearGradient>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5b60"/><stop offset="1" stop-color="#2c3a3e"/></linearGradient></defs>
+      <rect width="1440" height="800" fill="url(#sky)"/>
+      <path d="M0 470 L180 330 L300 400 L470 250 L560 300 L700 170 L760 140 L820 175 L960 290 L1080 230 L1240 330 L1440 280 L1440 560 L0 560 Z" fill="#cfd8d9"/>
+      <path d="M700 170 L760 140 L820 175 L790 200 L760 182 L728 205 Z M470 250 L520 280 L495 300 L470 285 L440 305 Z" fill="#fff"/>
+      <path d="M0 520 L220 430 L380 480 L560 400 L720 470 L900 410 L1100 470 L1300 420 L1440 450 L1440 600 L0 600 Z" fill="#5d6d6a"/>
+      <path d="M0 560 C 300 540 600 575 900 555 S 1300 545 1440 560 L1440 800 L0 800 Z" fill="url(#lake)"/>
+      <g fill="#2b3b38">${Array.from({length:46},(_,i)=>{const x=i*32+ (i%3)*6, h=60+((i*37)%55);return `<path d="M${x} 575 L${x+14} ${575-h} L${x+28} 575 Z"/>`}).join("")}</g>
+      <g transform="translate(250 330)" fill="#1e2b2e" opacity=".9">
+        <circle cx="150" cy="90" r="70"/><path d="M20 470 C 25 270 80 190 150 190 S 275 270 280 470 Z"/>
+      </g>
+      <text x="390" y="785" text-anchor="middle" font-family="Oswald, sans-serif" font-size="20" fill="#cfd8d9" letter-spacing="2">REPLACE WITH YOUR OUTDOOR PHOTO</text>
+    </svg>`;
+  }
+
+  // Videos
+  $("vgrid").innerHTML = S.videos.map(v => `<a class="vid" href="${esc(v.url)}" target="_blank" rel="noopener" ${v.thumb?`style="background-image:url('${esc(v.thumb)}')"`:""}><i aria-hidden="true"></i><b>${esc(v.title)}</b></a>`).join("");
+
+  // About
+  $("aboutPic").innerHTML = S.aboutPhoto ? `<img src="${esc(S.aboutPhoto)}" alt="${esc(full)}">` :
+    `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder photo"><rect width="400" height="500" fill="#20343b"/><circle cx="200" cy="190" r="80" fill="#2e4850"/><path d="M50 500 C 60 340 130 290 200 290 S 340 340 350 500 Z" fill="#2e4850"/><text x="200" y="470" text-anchor="middle" font-family="Oswald,sans-serif" font-size="16" fill="#6c8a92" letter-spacing="2">CANDID PHOTO 4:5</text></svg>`;
+  $("aboutTitle").textContent = S.aboutTitle;
+  $("aboutText").innerHTML = S.aboutText.map(p=>`<p>${esc(p)}</p>`).join("");
+  $("stats").innerHTML = S.stats.map(s=>`<div><b>${esc(s.big)}</b><span>${esc(s.small)}</span></div>`).join("");
+
+  // Platform
+  $("platIntro").textContent = S.platformIntro;
+  $("planks").innerHTML = S.platform.map((p,i)=>`
+    <div class="plank"><div class="n">${String(i+1).padStart(2,"0")}</div>
+      <h3>${esc(p.title)}</h3>
+      <div><p>${esc(p.text)}</p><ul>${(p.points||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`).join("");
+
+  $("quote").textContent = `“${S.quote}”`;
+  $("quoteBy").textContent = `— ${full}`;
+
+  $("endorse").innerHTML = S.endorsements.map(e=>`<div><b>${esc(e.name)}</b><span>${esc(e.role)}</span></div>`).join("");
+
+  $("evlist").innerHTML = S.events.map(e=>`
+    <div class="ev"><div class="d"><small>${esc(e.month)}</small><b>${esc(e.day)}</b></div>
+      <div><h3>${esc(e.title)}</h3><p>${esc(e.detail)}</p></div>
+      <a class="btn-field" href="${esc(e.link)}">RSVP</a></div>`).join("");
+
+  // Join
+  $("joinH").innerHTML = `${esc(S.joinHeadline[0])}<span style="display:block;font-size:.52em;margin-top:10px">${S.joinHeadline.slice(1).map(esc).join("<br>")}</span>`;
+  $("ask").textContent = S.donateAsk;
+  const sep = S.donateUrl.includes("?") ? "&" : "?";
+  $("amts").innerHTML = S.donateAmounts.map(a=>`<a href="${esc(S.donateUrl)}${sep}amount=${a}">$${a}</a>`).join("") + `<a class="wide" href="${esc(S.donateUrl)}">Custom amount</a>`;
+  $("dnote").textContent = S.donateNote;
+  $("consentTxt").textContent = `By checking this box and submitting your mobile number, you agree to receive periodic text messages from ${S.paidForBy}. Message and data rates may apply. Reply STOP to opt out. Checks can be mailed to ${S.paidForBy}, ${S.mailingAddressForChecks}.`;
+
+  // Footer
+  $("paid").textContent = `Paid for by ${S.paidForBy}${S.party ? " (" + S.party + ")" : ""}, ${S.committeeAddress}`;
+  $("fcontact").innerHTML = `<a href="mailto:${esc(S.email)}">${esc(S.email)}</a><br>${esc(S.phone)}`;
+  $("trees").innerHTML = Array.from({length:60},(_,i)=>{const x=i*24+((i*7)%11), h=26+((i*29)%30), y=262;return `<path d="M${x} ${y} L${x+9} ${y-h} L${x+18} ${y} Z"/>`}).join("");
+
+  // Form
+  $("volForm").addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const f = ev.target, data = new FormData(f), st = $("formStatus");
+    if (S.formAction) {
+      try { await fetch(S.formAction,{method:"POST",body:data,mode:"no-cors"}); st.textContent="Thank you! We'll be in touch soon."; f.reset(); }
+      catch(e){ st.textContent=`Something went wrong. Please email ${S.email}.`; }
+    } else {
+      const lines=[]; for (const [k,v] of data.entries()) lines.push(`${k}: ${v}`);
+      window.location.href = `mailto:${S.email}?subject=${encodeURIComponent("Volunteer sign-up")}&body=${encodeURIComponent(lines.join("\n"))}`;
+      st.textContent = `Opening your email app. If nothing opens, write to ${S.email}.`;
+    }
+  });
+})();
+</script>
+</body>
+</html>

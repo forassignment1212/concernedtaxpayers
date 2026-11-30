@@ -1,0 +1,635 @@
+CAMPAIGN IN A BOX
+A project of Concerned Taxpayers of Washington
+
+Washington PDC Compliance Guide for First-Time Candidates
+
+As of Nov. 30, 2026
+
+How to use this guide
+
+This guide is for first-time candidates for state, county, city, school board
+and special-district offices in Washington who will raise and spend money
+under the Public Disclosure Commission (PDC). It walks through the rules in
+the order you will meet them: getting registered, raising money, spending it,
+reporting it, advertising, and closing out.
+
+-   The law moved in 2026. Washington's campaign finance law was recodified
+    from RCW 42.17A to Title 29B in January 2026. Older PDC pages, trainings
+    and forms still cite 42.17A; the rules are the same.
+
+-   Federal races are different. Candidates for Congress file with the Federal
+    Election Commission, not the PDC.
+
+-   Confirm before you act. Limits, thresholds and deadlines change, and the
+    PDC publishes a new calendar every year. Check pdc.wa.gov or call the PDC
+    at (877) 601-2828 before any deadline, and get a campaign-finance attorney
+    for anything unusual. This guide is a summary, not legal advice.
+
+-   Take the free training. The PDC runs free online "Disclosure 101" and ORCA
+    classes for candidates and treasurers. Taking one before you file is the
+    single best thing you can do.
+
+1. Before you announce: becoming a candidate and registering
+
+You have two weeks from the day you become a candidate to register, and the
+clock starts earlier than most people think.
+
+You become a candidate the first time you do any of these (PDC Disclosure 101,
+2026 (https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf)):
+
+-   Raise or spend money for your campaign, including your own money.
+
+-   Reserve or buy space or time for advertising (a website domain, a printing
+    order, a radio slot).
+
+-   Authorize someone else to raise money or spend for you.
+
+-   Publicly say you are running.
+
+-   File a declaration of candidacy with the elections office.
+
+Testing the waters (talking to family, a few supporters or party leaders) is
+fine. Once you take any step above, start the two-week clock.
+
+What to file within two weeks
+
+  Filing                                     What it is                                                                                                                            Who files                                                                                                                               How
+  ------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------------------
+  C-1 Candidate Registration                 Registers your campaign, committee name, treasurer, bank and reporting option (mini or full)                                          State and county-wide candidates; local candidates in jurisdictions of 5,000+ registered voters, or anyone expecting to raise $7,000+   PDC online campaign registration application (not ORCA)
+  F-1 Personal Financial Affairs Statement   Your income, assets, Washington real estate, debts (not credit cards), businesses you own 10%+ of or serve, for the prior 12 months   State and county-wide candidates; local candidates in jurisdictions of 2,000+ registered voters                                         PDC online F-1 application
+
+Small local races: under 2,000 voters and under $7,000 raised = no F-1 and no
+campaign reports; 2,000 to 4,999 voters and under $7,000 = F-1 only (PDC
+Disclosure 101
+(https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf)). Once
+elected, you file a new F-1 every April.
+
+Set up before your first dollar comes in
+
+1.  Pick a committee name. Usually "Friends of [Your Name]" or "[Name] for
+    [Office]." Use the exact same name on the C-1 and the bank account.
+
+2.  Pick a treasurer. You can be your own treasurer, but a separate,
+    detail-minded treasurer (or a professional one) is strongly recommended.
+    The treasurer files reports and signs off on them.
+
+3.  Open a separate campaign bank account at a bank or credit union doing
+    business in Washington. Never mix campaign and personal money. The bank
+    may ask for an EIN (a free IRS tax ID); the PDC does not give tax advice
+    (PDC: Bank accounts
+    (https://www.pdc.wa.gov/registration-reporting/candidates-committees/registration-reporting-basics/bank-accounts)).
+
+4.  Set up ORCA (the PDC's free campaign accounting and reporting software) or
+    a PDC-compatible vendor. All reports are filed electronically.
+
+5.  Set up an online donation processor if you will take cards. Online
+    contributions count as received when the processor transfers them to your
+    campaign account.
+
+2. Choose mini or full reporting
+
+If there is any real chance you will raise more than $7,000 or take more than
+$500 from one donor, choose full reporting from day one.
+
+                                Mini reporting                                                 Full reporting
+  ----------------------------- -------------------------------------------------------------- ----------------------------------------------------------------
+  Total raised and spent        $7,000 or less for the whole campaign (plus your filing fee)   No limit
+  Largest gift from one donor   $500 (you can give yourself more, up to the $7,000 total)      Contribution limits apply (section 3)
+  Reports you file              C-1 and F-1 only                                               C-1, F-1, plus C-3 deposit reports and C-4 expenditure reports
+  Records                       Must still keep full records of every transaction              Same
+
+Sources: PDC: Choosing mini or full reporting (https://pdc.wa.gov/node/249),
+PDC FAQ (https://www.pdc.wa.gov/node/496).
+
+Switching from mini to full is slow and risky. You must stop at $7,000 and
+$500 until the PDC approves the switch, catch up on every report you would
+have filed, and meet a deadline set before each election. Going over the mini
+limits before approval can lead to enforcement action (PDC: What is a C-4
+(https://pdc.wa.gov/node/30435)).
+
+The PDC is also considering a petition to phase out mini reporting by 2032, so
+expect this option to narrow (PDC memo, Jan. 2026
+(https://www.pdc.wa.gov/sites/default/files/2026-01/06.01%20APA%20rulemaking%20mini%20reporting%20(Edwards)%20-%20mem%201.15.26.pdf)).
+
+3. Raising money
+
+Most donors can give a legislative or local candidate $1,200 per election, and
+a statewide, judicial or port candidate $2,400 per election, counting the
+primary and general separately.
+
+Contribution limits per donor (in effect since April 1, 2023; the PDC can
+adjust them for inflation at the start of even-numbered years, so recheck in
+January 2028)
+
+  Recipient                                                                   Individual, business, union or PAC                                    Notes
+  --------------------------------------------------------------------------- --------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------
+  Legislative, county, city, mayor, school director candidates                $1,200 per election                                                   Some cities and counties set their own limits (King County does, for example); check your local elections office
+  Statewide executive, judicial, and port commissioner candidates             $2,400 per election                                                   Judicial candidates cannot receive from party or caucus committees
+  Party and caucus committees to a candidate                                  $1.20 per registered voter in the district, per cycle (2026 figure)   Legislative district and county parties can give only to candidates their voters elect
+  Special-purpose districts not listed by the PDC (many fire, water, parks)   No state limit                                                        Disclosure rules still apply
+
+Sources: PDC: Contribution limits (https://pdc.wa.gov/node/109), PDC:
+Legislative candidate limit (https://www.pdc.wa.gov/node/708), The Center
+Square, July 2026
+(https://thecentersquare.com/washington/article_6da2d82a-5275-47d3-ae96-546cd1454698.html?a=),
+King County CSI-13 (Jan. 2026)
+(https://cdn.kingcounty.gov/-/media/king-county/depts/elections/for-candidates/pdfs/campaign-contribution-limits.pdf?rev=b67c9c0e6dac4074a221ba9804d26b53&hash=53F692FAC94DEC401CA17AB3684E812E).
+
+How the limits work in practice
+
+-   Primary and general are separate elections. A donor can give $1,200 for
+    the primary and $1,200 for the general. Primary money must be received by
+    primary election day (unless you lost and have primary debt, in which case
+    donors have 30 days). No general-election contributions after December 31
+    of the election year, except your own money.
+
+-   If you are not on the general ballot, you must return general-election
+    contributions.
+
+-   Spouses and family members are subject to limits like anyone else. A check
+    signed by two people is split evenly unless they tell you otherwise.
+
+-   Your own money is unlimited (unless you chose mini reporting). If you loan
+    the campaign money, put it in writing and report it; you can repay
+    yourself no more than $7,500 per election. If the campaign doesn't
+    reimburse you for an expense within 21 days, it becomes a loan.
+
+-   Corporations, unions and PACs may give to candidates in Washington, within
+    the same limits.
+
+-   Foreign nationals may not contribute or take part in campaign decisions.
+    For any donor that is not an individual, get a written certification that
+    no foreign national money or decision-making is involved (the PDC has a
+    sample form).
+
+-   Anonymous money is capped at $500 or 1% of your total per calendar year,
+    whichever is greater. Never solicit it.
+
+-   Never reimburse someone for a contribution or let one person give in
+    another's name. This is one of the PDC's eight major violations.
+
+-   Over-limit or illegal contributions must go back within 10 business days,
+    to the donor or, if the donor is unknown, to the State Treasurer.
+
+What to collect from every donor
+
+  Contribution total from one donor   Information required
+  ----------------------------------- ----------------------------------------------------------------
+  Over $100                           Name and address
+  Over $250                           Name, address, occupation, and employer's name, city and state
+  Pledges of $150 or more             Name and address
+
+Source: PDC Disclosure 101, 2026
+(https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf). Put
+these fields on every contribution card, donation page and event sign-in sheet
+from day one.
+
+Deposit every contribution within 5 business days into the campaign account
+(RCW 29B.25.060
+(https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2029B%20TITLE/RCW%20%2029B.%2025%20%20CHAPTER/RCW%20%2029B.%2025%20.060.pdf)).
+A weekly deposit day keeps you compliant.
+
+In-kind contributions (donated goods or paid services: food for an event, a
+printing job, a consultant's time) count toward the donor's limit at fair
+market value and must be reported. Volunteer time is not a contribution if the
+person isn't paid for it and it isn't their normal paid work; a volunteer's
+own expenses under $200 are not reported.
+
+Low-cost fundraisers with simpler record rules: food or entertainment events
+with admission of $100 or less, auctions of items worth $150 or less per
+buyer, and retail sales at fair market value. Home hospitality with no fee is
+not a contribution.
+
+Last-minute money, general election. State law limits a candidate on the
+general ballot to $7,500 from any one source (including the candidate) in the
+final 21 days, and $75,000 for statewide races. In October 2026 the PDC voted
+to suspend enforcement of these caps over constitutional concerns (Washington
+State Standard, Oct. 28, 2026
+(https://washingtonstatestandard.com/2026/10/28/amid-legal-concerns-wa-suspends-contribution-limits-for-candidates-and-pacs/)).
+Check the PDC's position before your election. The 48-hour reporting of
+$1,500+ gifts (section 5) still applies.
+
+4. Spending money
+
+Every dollar the campaign spends must be directly related to the campaign;
+anything else is prohibited personal use (PDC: Personal use
+(https://pdc.wa.gov/node/305)).
+
+Allowed payments to the candidate or a campaign worker (with documentation):
+
+-   Lost earnings from time spent campaigning, backed by pay stubs showing
+    what you would have earned.
+
+-   Out-of-pocket campaign expenses, with a receipt or a detailed list (date,
+    vendor, purpose, amount). No receipt, no reimbursement.
+
+-   Child care that would not have been needed without the campaign.
+
+-   Phone and vehicle costs, prorated to the campaign share only.
+
+-   Loan repayments, within the $7,500-per-election cap on repaying yourself.
+
+-   Personal safety measures tied to the campaign, per PDC guidance issued in
+    2025 (PDC: Personal safety expenses (https://pdc.wa.gov/node/30468)).
+
+Not allowed from campaign funds: club memberships, newspaper subscriptions,
+gifts to constituents, charitable donations during the campaign, and anything
+you would pay for whether or not you were running. You also cannot give
+campaign money to other candidates or PACs while the campaign is active (PDC:
+Contribution limits (https://pdc.wa.gov/node/109)).
+
+Good spending habits
+
+-   Pay vendors from the campaign account, not a personal card. If you must
+    use a personal card, reimburse within 21 days or it becomes a loan.
+
+-   Keep an invoice or receipt for every expense, including those paid by
+    volunteers or consultants on the campaign's behalf.
+
+-   Ask vendors and consultants for itemized bills. Payments to consultants
+    must be reported with what they bought for you (ads, mail, printing), not
+    as one lump sum.
+
+-   Debt counts. Unpaid bills over $1,000 that are more than 10 business days
+    old at a report's closing date go on the C-4 (more than 5 business days
+    within 30 days of an election) (PDC Disclosure 101
+    (https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf)).
+
+After the election: surplus funds. Once all debts are paid, leftover money
+becomes surplus and may only be (PDC: Surplus funds
+(https://pdc.wa.gov/node/277)):
+
+1.  Refunded to contributors (up to what each gave).
+
+2.  Transferred without limit to a political party or legislative caucus
+    committee.
+
+3.  Held for a future campaign for the same office (a different office
+    requires written permission from each contributor).
+
+4.  Paid to you for documented lost earnings.
+
+5.  Donated to a charity registered with the Secretary of State.
+
+6.  Sent to the State Treasurer's general fund.
+
+7.  Moved to a separate Surplus Funds Account to pay non-reimbursed public
+    office expenses or any of the uses above.
+
+You cannot raise money "for surplus" or call money surplus while still taking
+contributions for that election.
+
+5. Reporting: what to file and when (full reporting)
+
+Missed pre-election reports are the most common violation: the PDC sent
+overdue notices to 179 candidates for one 21-day report and 146 for one 7-day
+report in 2025 (PDC news (https://pdc.wa.gov/news-events?page=15)).
+
+The two reports
+
+-   C-3 (contributions): one report per bank deposit, listing every
+    contribution in it.
+
+-   C-4 (expenditures and summary): everything spent, in-kind contributions
+    received, debts, loans and your running totals.
+
+The schedule (PDC: When do I file (https://www.pdc.wa.gov/node/498), PDC: C-3
+(https://pdc.wa.gov/node/269), PDC: C-4 (https://pdc.wa.gov/node/30435))
+
+  Period                                                           C-3 (deposits)                                                                        C-4 (spending)
+  ---------------------------------------------------------------- ------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  From registration through May 31 of the election year            By the 10th of the following month                                                    By the 10th of the following month, if you raised or spent more than $750 since your last report
+  June 1 through the general election                              Every Monday, for deposits in the prior 7 days                                        Mandatory, even with no activity: 21 days and 7 days before the primary and before the general, and on the 10th of the month after each election you are on the ballot for
+  After the general election                                       By the 10th of the following month                                                    Monthly, if over $750, until the campaign is closed out
+  Final 21 days before the general and 7 days before the primary   Any contribution of $1,500 or more from one source must be reported within 48 hours   
+
+Calculated 2027 and 2028 dates. These are worked out from the rules above;
+confirm them against the PDC's official key-dates calendar, which it posts
+each year.
+
+  Report                                          2027 (primary Aug. 3, general Nov. 2)   2028 (primary Aug. 1, general Nov. 7)
+  ----------------------------------------------- --------------------------------------- ---------------------------------------
+  Weekly C-3s begin                               June 1 (first due Monday, June 7)       June 1
+  21-day pre-primary C-4                          Tue., July 13                           Tue., July 11
+  7-day pre-primary C-4; 48-hour reports begin    Tue., July 27                           Tue., July 25
+  Post-primary C-4                                Fri., Sept. 10                          Mon., Sept. 11 (10th is a Sunday)
+  21-day pre-general C-4; 48-hour reports begin   Tue., Oct. 12                           Tue., Oct. 17
+  7-day pre-general C-4                           Tue., Oct. 26                           Tue., Oct. 31
+  Post-general C-4                                Fri., Dec. 10                           Mon., Dec. 11 (10th is a Sunday)
+
+This schedule may change for 2027 or 2028. The PDC's 2026 bill to replace it
+with monthly C-4s on the 10th (plus a second report on the 25th from July to
+October) passed the Senate but did not become law, and the PDC is considering
+asking again in 2027 (PDC, Aug. 2026
+(https://www.pdc.wa.gov/news/2026/commission-meeting-highlights-august-2026)).
+
+Tips for treasurers
+
+-   Enter contributions and expenses in ORCA as they happen, not the night
+    before a deadline.
+
+-   Put every C-4 date in your calendar the day you register, and file a day
+    early.
+
+-   Amend promptly if you find a mistake; small, quickly corrected errors are
+    treated far more leniently than ignored ones.
+
+6. Advertising and sponsor ID
+
+Every yard sign, mailer, website, ad and mass text must say who paid for it;
+the campaign is the sponsor of anything it pays for or arranges.
+
+What each type of ad must show (PDC: Sponsor ID placement and size
+(https://pdc.wa.gov/node/5892), PDC Disclosure 101
+(https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf))
+
+  Type                                                 Required                                                     Format
+  ---------------------------------------------------- ------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------
+  Mail, flyers, door hangers, newspaper ads, posters   Sponsor name, address, party preference (partisan offices)   Set apart from the ad text, on the first page; at least 10-point type or 10% of the largest type, whichever is bigger; not screened or half-toned
+  Yard signs                                           Name, address, party preference                              Same size rule. All signs need it, including signs printed before 2025; both sides of double-sided signs
+  Website                                              Name, address, party preference                              Visible, not hidden or blockable
+  TV, video, radio, online audio                       Name and party preference, shown or spoken                   Address not required
+  Small online ads, social posts, text messages        Same information                                             May use a one-click link to a page with the ID, or a rollover or pop-up visible at least 4 seconds
+  Social media profiles                                Name and party preference                                    In the cover image, bio, page details or a pinned post
+
+You do not need to list the office sought or your treasurer's name. Items too
+small for readable text (pens, buttons, balloons), T-shirts with under 60
+square inches of print, and newspaper ads of one column inch or less are
+exempt (PDC: When sponsor ID is not required
+(https://www.pdc.wa.gov/node/5893)).
+
+Party preference. If you run for a partisan office (legislature, most county
+offices, statewide executive), every ad about you must state your party
+preference, no matter who sponsors it. Official party logos or approved
+abbreviations are allowed (PDC: Party preference
+(https://pdc.wa.gov/node/78)).
+
+Content rules
+
+-   No defamatory falsehoods. It is a violation to sponsor, with actual malice
+    (knowing it's false or recklessly ignoring the truth), an ad that is libel
+    or defamation per se about a candidate. Stick to facts you can document,
+    and keep the documentation (PDC enforcement case 162582
+    (https://www.pdc.wa.gov/rules-enforcement/enforcement/enforcement-cases/162582)).
+
+-   Don't imply you are the incumbent if you aren't (no "re-elect" or "keep"),
+    and don't imply a party or group endorsement you don't have.
+
+-   AI-altered images, audio or video of a candidate expose the sponsor to a
+    lawsuit unless the ad says "This (image/video/audio) has been manipulated"
+    in the required format (RCW 29B.35.010
+    (https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2029B%20TITLE/RCW%20%2029B.%2035%20%20CHAPTER/RCW%20%2029B.%2035%20.010.htm)).
+    Simplest rule: don't use synthetic media of real people.
+
+-   Never pay for an endorsement or news coverage. Charging or paying for
+    either is illegal and one of the PDC's eight major violations.
+
+Outside groups and coordination. A PAC or person who spends independently to
+help you must not coordinate with you. If you share plans, polling, scripts or
+timing with a group, its spending can become an in-kind contribution to your
+campaign, subject to your limits. Keep outside groups at arm's length, and
+route any help through your campaign so it's reported.
+
+Signs. Placement rules come from WSDOT (state highways) and your city or
+county; call local Public Works for where and when signs can go up and when
+they must come down (PDC: Political advertising
+(https://pdc.wa.gov/node/112)).
+
+7. Public resources, public jobs and the session freeze
+
+Keep the campaign completely separate from any government office, building,
+staff, email or equipment.
+
+Public facilities. No one may use the facilities of a public agency (offices,
+phones, email, vehicles, websites, staff time, mailing lists) to support or
+oppose a candidate (PDC Disclosure 101
+(https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf)). If
+you work for a city, county, school district or the state, campaign only on
+your own time and your own devices, and never ask co-workers for help on the
+clock.
+
+Elected officials may not solicit contributions from employees of their own
+agency, one of the PDC's eight major violations.
+
+Legislative session freeze. Legislators, statewide elected officials, and
+anyone employed by or acting for them may not solicit or accept contributions
+from 30 days before the regular session through adjournment, and during any
+special session (PDC: Legislative session freeze
+(https://www.pdc.wa.gov/node/302)). The PDC has applied this to legislative
+staff running for local office (PDC memo
+(https://pdc.wa.gov/sites/default/files/2023-10/04.01%20Legislative%20Freeze%20-%20employees%20RCW%2042.17A.560%20mem.pdf)).
+If you are a first-time candidate who works for a legislator or caucus, plan
+your fundraising around it.
+
+  Session                                               Freeze begins (calculated)   Freeze ends
+  ----------------------------------------------------- ---------------------------- --------------------------
+  2027 regular session (convenes Mon., Jan. 11, 2027)   Sat., Dec. 12, 2026          Day of final adjournment
+  2028 regular session (convenes Mon., Jan. 10, 2028)   Sat., Dec. 11, 2027          Day of final adjournment
+
+Challengers who don't hold state office or work for someone who does are not
+covered by the freeze.
+
+Local candidates and city or county rules. Some cities and counties have their
+own ethics codes, contribution limits and disclosure rules on top of the
+PDC's. Ask your county elections office and city clerk what applies when you
+file.
+
+8. Records, public inspection and enforcement
+
+Keep your books current within one business day, because anyone can ask to see
+them in the final 10 days before each election.
+
+Records to keep for at least five years (PDC Disclosure 101
+(https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf)): bank
+statements, deposit slips, copies of checks, contributor cards and online
+donation reports, invoices and receipts (including those paid by others for
+you), loan agreements, in-kind contribution notices, foreign-national
+certifications, and reimbursement documentation.
+
+Public inspection of your books (WAC 390-16-043
+(https://www.law.cornell.edu/regulations/washington/WAC-390-16-043), PDC:
+Public inspection (https://pdc.wa.gov/node/366))
+
+-   Anyone may request to inspect your books by emailing the address on your
+    C-1, starting 10 calendar days before an election you are on the ballot
+    for. Mini reporters must allow inspection too.
+
+-   Inspections begin on the 8th day before the election, on weekdays, for at
+    least two consecutive hours between 9 a.m. and 5 p.m., within 48 hours of
+    the request, at a place you and the requester agree on. Digital inspection
+    is allowed.
+
+-   You don't have to make copies. Pick a monitored email address for your C-1
+    and check it daily during this window.
+
+How enforcement works (PDC: Enforcement hearings
+(https://pdc.wa.gov/node/461), PDC: Statement of understanding
+(https://www.pdc.wa.gov/node/459))
+
+  Step                         What happens                                                                         Penalty range
+  ---------------------------- ------------------------------------------------------------------------------------ -------------------------------------------------
+  Overdue notice               The PDC emails you that a report looks late                                          None if you file promptly
+  Statement of understanding   You file the report, admit the violation and pay a set penalty, skipping a hearing   Small; set by rule
+  Brief enforcement hearing    Minor, undisputed violations heard by one commissioner                               Up to $2,000 (raised from $1,000 by 2025 rules)
+  Full commission hearing      Serious or disputed violations                                                       Up to $10,000 per violation, more by settlement
+
+Sources: WSR 25-16-030
+(https://lawfilesext.leg.wa.gov/law/wsr/2025/16/25-16-030.htm), PDC: Penalties
+increase (https://pdc.wa.gov/node/43577). Repeat violations of the same rule
+draw progressively larger penalties.
+
+Complaints. Anyone, including your opponent, can file a complaint with the
+PDC, often in the final weeks of a race. The best defense is reports filed on
+time, complete contributor information, and receipts for everything. If you
+get a complaint, respond in writing, fix any real error quickly, and consider
+calling a campaign-finance attorney.
+
+9. Checklists
+
+Print these and work through them with your treasurer.
+
+First two weeks after you become a candidate
+
+-   [ ] Write down the date you became a candidate (section 1)
+
+-   [ ] Choose committee name and treasurer
+
+-   [ ] Choose mini or full reporting (when in doubt, full)
+
+-   [ ] Open the campaign bank account in the committee's name
+
+-   [ ] File the C-1 in the PDC campaign registration app
+
+-   [ ] File the F-1
+
+-   [ ] Install ORCA or set up a compatible vendor; enter opening balances
+
+-   [ ] Put every 2027 and 2028 reporting date in a shared calendar (section
+    5)
+
+-   [ ] Sign up for a PDC Disclosure 101 or ORCA class
+
+-   [ ] Add required donor fields (name, address, occupation, employer) to
+    every contribution form and online page
+
+-   [ ] Add sponsor ID and party preference to the website and social media
+    profiles
+
+-   [ ] Check city or county contribution limits and sign rules
+
+Every week (once active)
+
+-   [ ] Deposit all contributions within 5 business days
+
+-   [ ] Enter contributions and expenses in ORCA
+
+-   [ ] Track each donor's total against the per-election limit
+
+-   [ ] Reimburse out-of-pocket expenses within 21 days, with receipts
+
+-   [ ] From June 1 of the election year: file C-3s every Monday
+
+Every month
+
+-   [ ] By the 10th: file C-3s (before June) and a C-4 if over $750 since the
+    last report
+
+-   [ ] Reconcile ORCA against the bank statement
+
+-   [ ] Review every ad, mailer and sign proof for sponsor ID before it goes
+    out
+
+Final weeks before each election
+
+-   [ ] File the 21-day and 7-day C-4s even if nothing happened
+
+-   [ ] Report any $1,500+ gift from one source within 48 hours (7 days before
+    the primary, 21 days before the general)
+
+-   [ ] Check the PDC's current position on the last-minute contribution caps
+
+-   [ ] Keep books current daily and monitor the C-1 email for inspection
+    requests
+
+-   [ ] Keep outside groups at arm's length; no coordination
+
+After the election
+
+-   [ ] File the post-election C-4 on the 10th of the following month
+
+-   [ ] Return general-election contributions if you lost in the primary
+
+-   [ ] Pay all debts; no general-election contributions after Dec. 31
+
+-   [ ] Decide what to do with surplus funds (section 4) and report it
+
+-   [ ] Keep filing monthly until the account is empty, then file a final
+    report and close the campaign
+
+-   [ ] If elected: file a new F-1 every April; learn the session freeze if
+    you will hold state office
+
+-   [ ] Store all records for five years
+
+Contacts and sources
+
+Washington Public Disclosure Commission: 711 Capitol Way S., Room 206,
+Olympia, WA 98504 · (877) 601-2828 toll-free in WA or (360) 753-1111 ·
+pdc@pdc.wa.gov · pdc.wa.gov. Staff answer compliance questions free of charge;
+ask before you act when unsure.
+
+Sources
+
+-   PDC Disclosure 101 training slides (Jan. 2026)
+    (https://pdc.wa.gov/sites/default/files/2026-01/2026.D101.training.pdf)
+
+-   PDC: Becoming a candidate (https://pdc.wa.gov/node/820)
+
+-   PDC: Choosing mini or full reporting (https://pdc.wa.gov/node/249) · Mini
+    reporting FAQ (https://www.pdc.wa.gov/node/496) · Mini reporting petition
+    memo (Jan. 2026)
+    (https://www.pdc.wa.gov/sites/default/files/2026-01/06.01%20APA%20rulemaking%20mini%20reporting%20(Edwards)%20-%20mem%201.15.26.pdf)
+
+-   PDC: Bank accounts
+    (https://www.pdc.wa.gov/registration-reporting/candidates-committees/registration-reporting-basics/bank-accounts)
+    · RCW 29B.25.060 (deposits)
+    (https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2029B%20TITLE/RCW%20%2029B.%2025%20%20CHAPTER/RCW%20%2029B.%2025%20.060.pdf)
+
+-   PDC: Contribution limits (https://pdc.wa.gov/node/109) · Legislative
+    candidate limit (https://www.pdc.wa.gov/node/708) · King County CSI-13
+    (Jan. 2026)
+    (https://cdn.kingcounty.gov/-/media/king-county/depts/elections/for-candidates/pdfs/campaign-contribution-limits.pdf?rev=b67c9c0e6dac4074a221ba9804d26b53&hash=53F692FAC94DEC401CA17AB3684E812E)
+    · The Center Square, July 2026
+    (https://thecentersquare.com/washington/article_6da2d82a-5275-47d3-ae96-546cd1454698.html?a=)
+
+-   PDC: Last-minute contributions (https://pdc.wa.gov/node/268) · Washington
+    State Standard, Oct. 28, 2026
+    (https://washingtonstatestandard.com/2026/10/28/amid-legal-concerns-wa-suspends-contribution-limits-for-candidates-and-pacs/)
+
+-   PDC: Personal use (https://pdc.wa.gov/node/305) · Surplus funds
+    (https://pdc.wa.gov/node/277) · Personal safety expenses
+    (https://pdc.wa.gov/node/30468)
+
+-   PDC: When do I file (https://www.pdc.wa.gov/node/498) · C-3
+    (https://pdc.wa.gov/node/269) · C-4 (https://pdc.wa.gov/node/30435) ·
+    Commission highlights, Aug. 2026
+    (https://www.pdc.wa.gov/news/2026/commission-meeting-highlights-august-2026)
+
+-   PDC: Sponsor ID placement and size (https://pdc.wa.gov/node/5892) ·
+    Exemptions (https://www.pdc.wa.gov/node/5893) · Party preference
+    (https://pdc.wa.gov/node/78) · Political advertising
+    (https://pdc.wa.gov/node/112) · RCW 29B.35.010 (synthetic media)
+    (https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2029B%20TITLE/RCW%20%2029B.%2035%20%20CHAPTER/RCW%20%2029B.%2035%20.010.htm)
+
+-   PDC: Legislative session freeze (https://www.pdc.wa.gov/node/302) · Freeze
+    and legislative staff memo
+    (https://pdc.wa.gov/sites/default/files/2023-10/04.01%20Legislative%20Freeze%20-%20employees%20RCW%2042.17A.560%20mem.pdf)
+
+-   WAC 390-16-043 (public inspection)
+    (https://www.law.cornell.edu/regulations/washington/WAC-390-16-043) · PDC:
+    Public inspection (https://pdc.wa.gov/node/366)
+
+-   PDC: Enforcement hearings (https://pdc.wa.gov/node/461) · Statement of
+    understanding (https://www.pdc.wa.gov/node/459) · WSR 25-16-030 (penalty
+    rules) (https://lawfilesext.leg.wa.gov/law/wsr/2025/16/25-16-030.htm) ·
+    Penalties increase (https://pdc.wa.gov/node/43577)
